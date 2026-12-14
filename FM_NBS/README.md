@@ -34,7 +34,7 @@ Further notes on these two records:
 
 ## Door leakage
 
-`FM_NBS_Door_BR.csv`, `FM_NBS_Door_TR1.csv`, and `FM_NBS_Door_TR2.csv` were digitized from the figures of effective crack width, `wc` (mm), versus Reynolds number, `Re`, for the five perimeter segments of each door. The pressure difference, `dP` (Pa), and the mass flow rate of the segment, `Mdot` (g/s), are calculated from these values and the length of the segment with an air density of 1.2 kg/m³ and a viscosity of 1.8×10⁻⁵ kg/(m·s). The report does not list the measured pressure differences and flow rates.
+`FM_NBS_Door_BR.csv`, `FM_NBS_Door_TR1.csv`, and `FM_NBS_Door_TR2.csv` were digitized from the figures of effective crack width, `wc` (mm, rounded to 0.01 mm), versus Reynolds number, `Re` (rounded to an integer), for the five perimeter segments of each door. The pressure difference, `dP` (Pa), and the mass flow rate of the segment, `Mdot` (g/s), are calculated from these values and the length of the segment with an air density of 1.2 kg/m³ and a viscosity of 1.8×10⁻⁵ kg/(m·s). The report does not list the measured pressure differences and flow rates.
 
 ## Tables
 
