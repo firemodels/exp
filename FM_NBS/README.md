@@ -26,7 +26,7 @@ Further notes on these two records:
 
 - The time of ignition is inferred from the photometer records, which switch from millivolts to optical density 10 s before the times given above. In Test 21 the burn room pressure begins to rise about 2.5 s before this time of ignition, so the time base is uncertain by a few seconds.
 - The report (Appendix, Test 21) notes that pressure 2-3 was recorded on Barocel range 1, not 0.3 as indicated in the data header. The resolution of `dP 2-3` in the Test 21 record is 0.22 Pa, 3.3 times that of Test 19, which shows that the record was already converted with the correct range. No correction is applied.
-- The burn room oxygen analyzer (`Sta 9 O2`) reads 0.221 before the fire in Test 21, compared with 0.2095 for dry air. The data are not corrected. The validation plots measure the oxygen decrease from this initial value.
+- The burn room oxygen analyzer (`Sta 9 O2`) reads 0.225 before the fire in Test 21, compared with 0.2095 for dry air. The data are not corrected. The validation plots measure the oxygen decrease from this initial value.
 
 ## Tests 17 and 18
 
