@@ -8,7 +8,7 @@ These data are taken from the following report:
 
 ## Tests 19 and 21
 
-`FM_NBS_Test_19.csv` and `FM_NBS_Test_21.csv` are interpolated from the original records to 1 s intervals.
+`FM_NBS_Test_19.csv` and `FM_NBS_Test_21.csv` are 10 s averages of the original records. The value at time *t* is the average of the linearly interpolated record over the preceding 10 s, from *t* − 10 s to *t*, which is how FDS averages device output with `DT_DEVC=10.`. The value at *t* = 0 is the average over the 10 s before ignition. The values are rounded to 0.01 Pa, 0.1 g/s, 0.1 °C, 0.001 1/m, and 0.0001 volume fraction (0.00001 for CO).
 
 - Time is measured from ignition, which is 182 s (Test 19) and 183 s (Test 21) after the start of the record.
 - `dP a-b` is the pressure at tap *a* minus the pressure at tap *b* (Pa). Tap 4 is outside, and `dP 2-4` is the burn room pressure.
